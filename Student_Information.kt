@@ -10,7 +10,6 @@ fun main() {
 
     print("Please enter your percentage: ")
     val percentage = readln().toInt()
-
     println(
         """
         Student Details
