@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F5F7FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Assignments &amp; Homework"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#0D47A1"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Assignment 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_white_card"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Data Structures Project - AVL Trees" android:textColor="#111111" android:textSize="16sp" android:textStyle="bold"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Due Date: Oct 25, 2026" android:textColor="#C62828" android:textStyle="bold" android:layout_marginTop="4dp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Status: Pending Submission" android:textColor="#555555" android:textStyle="bold" android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <!-- Assignment 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_white_card"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="DBMS Normalization Assignment" android:textColor="#111111" android:textSize="16sp" android:textStyle="bold"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Due Date: Oct 18, 2026" android:textColor="#2E7D32" android:textStyle="bold" android:layout_marginTop="4dp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Status: Submitted Successfully" android:textColor="#2E7D32" android:textStyle="bold" android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

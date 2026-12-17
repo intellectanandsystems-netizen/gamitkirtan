@@ -4,6 +4,7 @@ package com.example.campusconnect
 import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
+import android.widget.TextView
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 
@@ -24,40 +25,45 @@ class DashboardActivity : AppCompatActivity() {
         val btnSettings = findViewById<Button>(R.id.btnSettings)
         val btnLogout = findViewById<Button>(R.id.btnLogout)
 
+        val navHome = findViewById<TextView>(R.id.tvNavHome)
+        val navAttendance = findViewById<TextView>(R.id.tvNavAttendance)
+        val navLibrary = findViewById<TextView>(R.id.tvNavLibrary)
+        val navProfile = findViewById<TextView>(R.id.tvNavProfile)
+
         btnProfile.setOnClickListener {
-            showMessage("My Profile")
+            startActivity(Intent(this, ProfileActivity::class.java))
         }
 
         btnAttendance.setOnClickListener {
-            showMessage("Attendance")
+            startActivity(Intent(this, AttendanceActivity::class.java))
         }
 
         btnTimetable.setOnClickListener {
-            showMessage("Class Timetable")
+            startActivity(Intent(this, TimetableActivity::class.java))
         }
 
         btnAssignment.setOnClickListener {
-            showMessage("Assignments")
+            startActivity(Intent(this, AssignmentActivity::class.java))
         }
 
         btnExam.setOnClickListener {
-            showMessage("Examinations")
+            startActivity(Intent(this, ExamActivity::class.java))
         }
 
         btnEvents.setOnClickListener {
-            showMessage("Campus Events")
+            startActivity(Intent(this, EventsActivity::class.java))
         }
 
         btnNotifications.setOnClickListener {
-            showMessage("Notifications")
+            startActivity(Intent(this, NotificationsActivity::class.java))
         }
 
         btnLibrary.setOnClickListener {
-            showMessage("Library")
+            startActivity(Intent(this, LibraryActivity::class.java))
         }
 
         btnSettings.setOnClickListener {
-            showMessage("Settings")
+            startActivity(Intent(this, SettingsActivity::class.java))
         }
 
         btnLogout.setOnClickListener {
@@ -65,9 +71,21 @@ class DashboardActivity : AppCompatActivity() {
             startActivity(intent)
             finish()
         }
-    }
 
-    private fun showMessage(message: String) {
-        Toast.makeText(this, "$message clicked!", Toast.LENGTH_SHORT).show()
+        navHome.setOnClickListener {
+            // Already on home dashboard
+        }
+
+        navAttendance.setOnClickListener {
+            startActivity(Intent(this, AttendanceActivity::class.java))
+        }
+
+        navLibrary.setOnClickListener {
+            startActivity(Intent(this, LibraryActivity::class.java))
+        }
+
+        navProfile.setOnClickListener {
+            startActivity(Intent(this, ProfileActivity::class.java))
+        }
     }
 }
