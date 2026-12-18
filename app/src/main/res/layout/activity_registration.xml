@@ -36,7 +36,7 @@
             android:text="Student Registration"
             android:textSize="26sp"
             android:textStyle="bold"
-            android:textColor="#0D47A1"
+            android:textColor="@color/navy_header"
             android:layout_gravity="center"
             android:layout_marginBottom="20dp"/>
 
@@ -151,7 +151,7 @@
             android:text="REGISTER"
             android:textSize="16sp"
             android:textStyle="bold"
-            android:backgroundTint="#0D47A1"
+            android:backgroundTint="@color/primary_blue"
             android:textColor="#FFFFFF"
             android:layout_marginTop="20dp"
             android:layout_marginBottom="30dp"/>

@@ -85,6 +85,16 @@ class RegistrationActivity : AppCompatActivity() {
             } else if (passStr != confirmPassStr) {
                 Toast.makeText(this, "Passwords do not match", Toast.LENGTH_SHORT).show()
             } else {
+                val selectedCourse = course.selectedItem?.toString().orEmpty()
+                getSharedPreferences("campus_prefs", MODE_PRIVATE).edit().apply {
+                    putString("student_name", name.text.toString().trim())
+                    putString("student_email", email.text.toString().trim())
+                    putString("student_phone", phone.text.toString().trim())
+                    if (selectedCourse.isNotBlank() && selectedCourse != "Select Course") {
+                        putString("student_course", selectedCourse)
+                    }
+                    apply()
+                }
                 Toast.makeText(this, "Registration Successful!", Toast.LENGTH_SHORT).show()
                 val intent = Intent(this, LoginActivity::class.java)
                 startActivity(intent)
