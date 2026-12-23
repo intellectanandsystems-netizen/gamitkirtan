@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_attendance"
+            android:icon="@drawable/ic_card_attendance"
+            android:title="Attendance" />
+        <item
+            android:id="@+id/nav_timetable"
+            android:icon="@drawable/ic_card_timetable"
+            android:title="Class Timetable" />
+        <item
+            android:id="@+id/nav_assignments"
+            android:icon="@drawable/ic_card_courses"
+            android:title="Assignments" />
+        <item
+            android:id="@+id/nav_exam"
+            android:icon="@drawable/ic_card_exam_form"
+            android:title="Examinations" />
+        <item
+            android:id="@+id/nav_library"
+            android:icon="@drawable/ic_card_library"
+            android:title="Library" />
+        <item
+            android:id="@+id/nav_events"
+            android:icon="@drawable/ic_card_events"
+            android:title="Campus Events" />
+        <item
+            android:id="@+id/nav_notifications"
+            android:icon="@drawable/ic_card_notices"
+            android:title="Notices &amp; Alerts" />
+        <item
+            android:id="@+id/nav_profile"
+            android:icon="@drawable/ic_card_admission"
+            android:title="My Profile" />
+        <item
+            android:id="@+id/nav_settings"
+            android:icon="@drawable/ic_card_settings"
+            android:title="Settings" />
+    </group>
+
+    <item android:title="Account">
+        <menu>
+            <item
+                android:id="@+id/nav_logout"
+                android:title="Logout" />
+        </menu>
+    </item>
+</menu>
