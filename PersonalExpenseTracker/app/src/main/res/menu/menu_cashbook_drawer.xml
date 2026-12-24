@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@+id/group_overview">
+        <item
+            android:id="@+id/nav_summary"
+            android:icon="@drawable/ic_summary"
+            android:title="Period Overview" />
+        <item
+            android:id="@+id/nav_account_summary"
+            android:icon="@drawable/ic_summary"
+            android:title="Wallet Balances" />
+        <item
+            android:id="@+id/nav_all_transactions"
+            android:icon="@drawable/ic_list"
+            android:title="All Wallets Activity" />
+        <item
+            android:id="@+id/nav_report_all"
+            android:icon="@drawable/ic_report"
+            android:title="Insights &amp; Report" />
+    </group>
+    <group android:id="@+id/group_wallets">
+        <item
+            android:id="@+id/nav_accounts"
+            android:icon="@drawable/ic_accounts"
+            android:title="Manage Wallets" />
+        <item
+            android:id="@+id/nav_transfer"
+            android:icon="@drawable/ic_transfer"
+            android:title="Transfer Funds" />
+        <item
+            android:id="@+id/nav_calendar"
+            android:icon="@drawable/ic_calendar"
+            android:title="Calendar View" />
+    </group>
+    <group android:id="@+id/group_tools">
+        <item
+            android:id="@+id/nav_notebook"
+            android:icon="@drawable/ic_notebook"
+            android:title="Finance Notes" />
+        <item
+            android:id="@+id/nav_cash_calculator"
+            android:icon="@drawable/ic_cash_note"
+            android:title="Note Counter" />
+        <item
+            android:id="@+id/nav_backup_restore"
+            android:icon="@drawable/ic_backup"
+            android:title="Backup &amp; Restore" />
+        <item
+            android:id="@+id/nav_deleted"
+            android:icon="@drawable/ic_delete"
+            android:title="Trash Bin" />
+    </group>
+    <group android:id="@+id/group_app">
+        <item
+            android:id="@+id/nav_settings"
+            android:icon="@drawable/ic_settings"
+            android:title="Currency Settings" />
+        <item
+            android:id="@+id/nav_help"
+            android:icon="@drawable/ic_help"
+            android:title="Help &amp; Tips" />
+        <item
+            android:id="@+id/nav_logout"
+            android:icon="@drawable/ic_logout"
+            android:title="Sign Out" />
+    </group>
+</menu>

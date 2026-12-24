@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Brand Palette (inspired by splash wallet & piggy bank) -->
+    <color name="primary">#0F766E</color>
+    <color name="primary_variant">#0B3B46</color>
+    <color name="secondary">#F59E0B</color>
+    <color name="accent">#14B8A6</color>
+    <color name="background">#F1F5F9</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- Original ExpenseTracker UI Tokens -->
+    <color name="cb_blue">#0D4F5C</color>
+    <color name="cb_blue_dark">#082F3B</color>
+    <color name="cb_blue_light">#CCFBF1</color>
+    <color name="cb_teal">#0F766E</color>
+    <color name="cb_mint">#2DD4BF</color>
+    <color name="cb_gold">#F59E0B</color>
+    <color name="cb_gold_soft">#FEF3C7</color>
+    <color name="cb_green">#059669</color>
+    <color name="cb_green_dark">#047857</color>
+    <color name="cb_green_soft">#D1FAE5</color>
+    <color name="cb_red">#E11D48</color>
+    <color name="cb_red_dark">#BE123C</color>
+    <color name="cb_red_soft">#FFE4E6</color>
+    <color name="cb_bg">#F2F6F7</color>
+    <color name="cb_surface">#FFFFFF</color>
+    <color name="cb_divider">#E2E8F0</color>
+    <color name="cb_text_primary">#0F172A</color>
+    <color name="cb_text_secondary">#64748B</color>
+    <color name="cb_inactive_pill">#E2E8F0</color>
+    <color name="cb_balance_blue">#0B3B46</color>
+    <color name="cb_row_alt">#F8FAFC</color>
+    <color name="cb_header_tint">#E6F4F1</color>
+</resources>
