@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary & Theme Palette -->
+    <color name="primary_blue">#2563EB</color>
+    <color name="primary_dark">#0F172A</color>
+    <color name="navy_header">#1E1B4B</color>
+    <color name="header_gradient_start">#1E1B4B</color>
+    <color name="header_gradient_mid">#312E81</color>
+    <color name="header_gradient_end">#0F766E</color>
+    <color name="navy_header_wave_shadow">#C7D2FE</color>
+    <color name="avatar_blue">#14B8A6</color>
+
+    <!-- Vibrant Accents -->
+    <color name="accent_purple">#7C3AED</color>
+    <color name="accent_teal">#0D9488</color>
+    <color name="accent_emerald">#059669</color>
+    <color name="accent_rose">#E11D48</color>
+    <color name="accent_amber">#D97706</color>
+    <color name="accent_indigo">#4338CA</color>
+    <color name="accent_sky">#0284C7</color>
+    <color name="accent_slate">#475569</color>
+    <color name="badge_red">#F43F5E</color>
+
+    <!-- Soft Card Icon Circle Backgrounds -->
+    <color name="bg_tint_blue">#DBEAFE</color>
+    <color name="bg_tint_teal">#CCFBF1</color>
+    <color name="bg_tint_purple">#EDE9FE</color>
+    <color name="bg_tint_emerald">#D1FAE5</color>
+    <color name="bg_tint_rose">#FFE4E6</color>
+    <color name="bg_tint_amber">#FEF3C7</color>
+    <color name="bg_tint_sky">#E0F2FE</color>
+    <color name="bg_tint_slate">#E2E8F0</color>
+
+    <!-- Backgrounds & Surfaces -->
+    <color name="background_light">#F8FAFC</color>
+    <color name="dashboard_bg">#F1F5F9</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="pill_bg">#E2E8F0</color>
+    <color name="icon_circle_bg">#EEF2F7</color>
+    <color name="divider_color">#E2E8F0</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_muted">#94A3B8</color>
+    <color name="card_title_text">#0F172A</color>
+
+    <!-- Chip States -->
+    <color name="chip_selected_bg">#2563EB</color>
+    <color name="chip_unselected_bg">#E2E8F0</color>
+    <color name="chip_selected_text">#FFFFFF</color>
+    <color name="chip_unselected_text">#475569</color>
+
+    <!-- Status Badges -->
+    <color name="status_pending_bg">#FEF3C7</color>
+    <color name="status_pending_text">#B45309</color>
+    <color name="status_submitted_bg">#D1FAE5</color>
+    <color name="status_submitted_text">#047857</color>
+</resources>

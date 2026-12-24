@@ -1,0 +1,4 @@
+1) Installed Antigravity IDE
+2) Configured Github
+3) Created a sample Repository
+4) synced repo with Antigravity
